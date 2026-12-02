@@ -140,16 +140,11 @@ A curated list of the best open-source accounts payable (AP) management software
 
 ## SaaS / Hosted Platforms
 
-
-
-* [Xero Accounts Payable (AP)](https://xero.com) - Cloud accounting software featuring automated bill capture via Hubdoc, batch supplier payments, approval workflows, and real-time cash outflow tracking.
-
-* [Tipalti](https://tipalti.com) - End-to-end global payables automation platform featuring self-service supplier onboarding, KPMG-approved tax compliance (W-9/W-8/1099), OCR invoice processing, and payouts in 190+ countries.
-
-* [BILL (Bill.com)](https://bill.com) - Leading cloud accounts payable and receivable automation platform offering AI invoice capture, custom approval routing, ACH/wire/check payments, and two-way ERP sync.
-
-* [Stampli](https://stampli.com) - AI-powered accounts payable automation software centered around invoice collaboration, Billy the Bot AI coding, and deep ERP integrations.
-
-* [AvidXchange](https://avidxchange.com) - Mid-market accounts payable and payment automation software featuring digital invoice routing and an extensive supplier payment network.
-
-* [Melio](https://meliopayments.com) - Small-business B2B bill pay platform allowing businesses to pay vendor invoices via ACH bank transfer or credit card even where cards aren't accepted.
+| Platform | Description | Starting Price | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| [Xero Accounts Payable (AP)](https://xero.com) | Cloud accounting software featuring automated bill capture via Hubdoc, batch supplier payments, approval workflows, and real-time cash outflow tracking. | $27–$32/month (Starter/Early/Ignite plan; unlimited users) | 30-day free trial with full feature access (no credit card required); no forever-free plan. | ~$12B–$13.5B market cap (~$1.6B annual revenue) |
+| [Tipalti](https://tipalti.com) | End-to-end global payables automation platform featuring self-service supplier onboarding, KPMG-approved tax compliance (W-9/W-8/1099), OCR invoice processing, and payouts in 190+ countries. | $99/month (Select AP plan) or $249/month (Mass Payments), plus transaction/FX fees | No free tier or self-serve free trial (demo and custom quote only). | ~$8.3B valuation (~$200M+ ARR) |
+| [BILL (Bill.com)](https://bill.com) | Leading cloud accounts payable and receivable automation platform offering AI invoice capture, custom approval routing, ACH/wire/check payments, and two-way ERP sync. | $49/user/month (Essentials AP/AR plan); $0/user/month base for Spend & Expense | Free trial available for new users (duration varies by promo/demo); no forever-free AP/AR plan. | ~$4B–$6B market cap (~$1.65B annual revenue) |
+| [Melio](https://meliopayments.com) | Small-business B2B bill pay platform allowing businesses to pay vendor invoices via ACH bank transfer or credit card even where cards aren't accepted. | $0/month (Go Free); paid plans start at $25/month (Core, or $20/mo billed annually) | Forever-free Go tier: 1 user, 5 free ACH transfers/month ($0.50 each after), 2-way accounting sync capped at first 10 payments; plus 30-day free trial of paid plans. | ~$2.5B acquisition valuation (~$150M–$187M+ ARR) |
+| [AvidXchange](https://avidxchange.com) | Mid-market accounts payable and payment automation software featuring digital invoice routing and an extensive supplier payment network. | ~$5,000–$5,300/year (~$417–$442/month) for small teams (quote-based, plus setup & transaction fees) | No free tier or self-serve free trial (custom demo only). | ~$2.2B take-private valuation (~$440M annual revenue) |
+| [Stampli](https://stampli.com) | AI-powered accounts payable automation software centered around invoice collaboration, Billy the Bot AI coding, and deep ERP integrations. | ~$250–$1,500/month ($3,000–$18,000+/year) scaled by monthly invoice volume | No free tier or self-serve free trial (custom demo only). | Undisclosed valuation ($148M raised; ~$10M–$60M est. annual revenue) |
